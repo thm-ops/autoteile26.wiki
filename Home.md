@@ -1,6 +1,4 @@
-Welcome to the autoteile26 wiki!
-
-- [[Verzeichnisse|Verzeichnisse]]
+# Welcome to the autoteile26 wiki!
 
 ### Verzeichnisse 
 - - [[Datenbank Requirements|Datenbank]]
