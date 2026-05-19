@@ -85,6 +85,7 @@ Gewichteter Wert = Punkte × Gewichtung.
 | Verbreitung & Dokumentation | 10 % | 5 | 5 | 4 | 5 |
 | Integration mit Web-/Backend-Technologien | 10 % | 5 | 4 | 4 | 3 |
 | Gewichtete Gesamtpunktzahl | 100 % | 4,55 | 4,45 | 3,60 | 3,25 |
+<img width="678" height="451" alt="datenbank_entscheidung_plot" src="https://github.com/user-attachments/assets/4c11d681-875a-41d6-b0ec-ac2d98141d6b" />
 
 ---
 
