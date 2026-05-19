@@ -78,13 +78,13 @@ Gewichteter Wert = Punkte × Gewichtung.
 
 | Kriterium | Gewicht | PostgreSQL | MySQL/MariaDB | SQLite | MongoDB |
 |---|---|---|---|---|---|
-| ACID-/Transaktionssicherheit (Payment) | 25 % | 5 | 4 | 3 | 2 |
+| ACID-/Transaktionssicherheit (Payment) | 30 % | 5 | 4 | 3 | 2 |
 | Kosten / Lizenz (Open Source) | 15 % | 5 | 5 | 5 | 4 |
 | Eignung für Mehrbenutzerbetrieb | 20 % | 5 | 5 | 2 | 4 |
-| Lernkurve / Einarbeitung im Team | 15 % | 3 | 4 | 5 | 3 |
-| Verbreitung & Dokumentation | 15 % | 5 | 5 | 4 | 4 |
+| Lernkurve / Einarbeitung im Team | 15 % | 2 | 4 | 5 | 3 |
+| Verbreitung & Dokumentation | 10 % | 5 | 5 | 4 | 5 |
 | Integration mit Web-/Backend-Technologien | 10 % | 5 | 4 | 4 | 3 |
-| Gewichtete Gesamtpunktzahl | 100 % | 4,70 | 4,45 | 3,45 | 3,15 |
+| Gewichtete Gesamtpunktzahl | 100 % | 4,55 | 4,45 | 3,60 | 3,25 |
 
 ---
 
