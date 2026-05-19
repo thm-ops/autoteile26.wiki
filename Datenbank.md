@@ -1,4 +1,7 @@
 # Datenbank Requirements
+ ### System Vision
+Die Systemvision soll ist die Beschreibung die der Lead-Requiremtns-Engineer vorträgt um mit dem Stakeholder 
+
 
 Bewertungsskala: 1 (schlecht) bis 5 (sehr gut). Gewichtung in Prozent, Summe = 100 %. Gewichteter Wert = Punkte × Gewicht.
 
