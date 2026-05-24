@@ -1,14 +1,14 @@
-# Datenbank Requirements (ADR)
+# Database Requirements (ADR)
 
 ## Use Case
 
-Auswahl einer geeigneten Datenbank für den Onlineshop **AutoTeile26** sowie Dokumentation der Entscheidungsgrundlage.
+Selection of a suitable database for the online shop **AutoTeile26** and documentation of the decision-making basis.
 
 ---
 
 ## Status
 
-**Vorgeschlagen**
+**Proposed**
 
 ---
 
@@ -19,34 +19,34 @@ Auswahl einer geeigneten Datenbank für den Onlineshop **AutoTeile26** sowie Dok
 
 ---
 
-# Kontext
+# Context
 
-Das Projekt **AutoTeile26** ist ein webbasierter Onlineshop für Autoteile.  
-Kundinnen und Kunden sollen verschiedene Autoteile durchsuchen, in einen Warenkorb legen und anschließend über eine Online-Payment-Lösung (PayPal) bezahlen können.
+The project **AutoTeile26** is a web-based online shop for car parts.  
+Customers should be able to browse different car parts, add them to a shopping cart, and complete the payment process using an online payment solution (PayPal).
 
-Für das System wird eine persistente Datenhaltung benötigt, insbesondere für:
+The system requires persistent data storage, especially for:
 
-- Benutzerkonten
-- Warenkörbe
-- Produktdaten
-- Bestellungen
-- Zahlungsinformationen
-- Bestellstatus
+- User accounts
+- Shopping carts
+- Product data
+- Orders
+- Payment information
+- Order status
 
-Da Zahlungsprozesse verarbeitet werden, ist eine **transaktionssichere und konsistente Speicherung** der Daten essenziell. Fehlerhafte oder inkonsistente Datenstände (z. B. doppelte Bestellungen oder verlorene Zahlungsinformationen) müssen vermieden werden.
+Since payment processes are involved, **transaction-safe and consistent data storage** is essential. Incorrect or inconsistent data states (e.g., duplicate orders or lost payment information) must be avoided.
 
-Zusätzlich soll die Datenbank:
+Additionally, the database should:
 
-- mehrere gleichzeitige Benutzer unterstützen,
-- gut dokumentiert sein,
-- einfach in den bestehenden Tech-Stack integrierbar sein,
-- sowie für zukünftige Erweiterungen skalierbar bleiben.
+- support multiple concurrent users,
+- be well documented,
+- integrate easily into the existing tech stack,
+- and remain scalable for future extensions.
 
 ---
 
-# Betrachtete Optionen
+# Considered Options
 
-Folgende Datenbanksysteme wurden betrachtet:
+The following database systems were considered:
 
 - PostgreSQL
 - MySQL/MariaDB
@@ -55,120 +55,119 @@ Folgende Datenbanksysteme wurden betrachtet:
 
 ---
 
-# Entscheidungsgrundlage
+# Decision Basis
 
-Die Auswahl erfolgte anhand einer gewichteten Entscheidungsmatrix.  
-Besonderer Fokus lag auf:
+The selection was based on a weighted decision matrix.  
+Special focus was placed on:
 
-- ACID- und Transaktionssicherheit,
-- Mehrbenutzerfähigkeit,
-- Stabilität im Payment-Kontext,
-- Wartbarkeit und Dokumentation.
+- ACID and transaction safety,
+- multi-user capability,
+- stability in payment-related scenarios,
+- maintainability and documentation.
 
-Bewertungsskala:
+Rating scale:
 
-- **1 = schlecht**
-- **5 = sehr gut**
+- **1 = poor**
+- **5 = very good**
 
-Gewichteter Wert = Punkte × Gewichtung.
+Weighted value = score × weighting.
 
 ---
 
-# Entscheidungsmatrix
+# Decision Matrix
 
-| Kriterium | Gewicht | PostgreSQL | MySQL/MariaDB | SQLite | MongoDB |
+| Criterion | Weight | PostgreSQL | MySQL/MariaDB | SQLite | MongoDB |
 |---|---|---|---|---|---|
-| ACID-/Transaktionssicherheit (Payment) | 30 % | 5 | 4 | 3 | 2 |
-| Kosten / Lizenz (Open Source) | 15 % | 5 | 5 | 5 | 4 |
-| Eignung für Mehrbenutzerbetrieb | 20 % | 5 | 5 | 2 | 4 |
-| Lernkurve / Einarbeitung im Team | 15 % | 2 | 4 | 5 | 3 |
-| Verbreitung & Dokumentation | 10 % | 5 | 5 | 4 | 5 |
-| Integration mit Web-/Backend-Technologien | 10 % | 5 | 4 | 4 | 3 |
-| Gewichtete Gesamtpunktzahl | 100 % | 4,55 | 4,45 | 3,60 | 3,25 |
-<img width="678" height="451" alt="datenbank_entscheidung_plot" src="https://github.com/user-attachments/assets/4c11d681-875a-41d6-b0ec-ac2d98141d6b" />
+| ACID / Transaction Safety (Payment) | 30 % | 5 | 4 | 3 | 2 |
+| Cost / License (Open Source) | 15 % | 5 | 5 | 5 | 4 |
+| Suitability for Multi-User Operation | 20 % | 5 | 5 | 2 | 4 |
+| Learning Curve / Team Onboarding | 15 % | 2 | 4 | 5 | 3 |
+| Adoption & Documentation | 10 % | 5 | 5 | 4 | 5 |
+| Integration with Web / Backend Technologies | 10 % | 5 | 4 | 4 | 3 |
+| Weighted Overall Score | 100 % | 4.55 | 4.45 | 3.60 | 3.25 |
 
 ---
 
-# Begründung der Bewertungen
+# Justification of the Ratings
 
 ## PostgreSQL
 
-PostgreSQL bietet sehr starke ACID-Garantien und eine hohe Stabilität bei Transaktionen.  
-Gerade im Bereich von Zahlungsprozessen ist dies ein wichtiger Faktor, da Daten jederzeit konsistent bleiben müssen.
+PostgreSQL provides very strong ACID guarantees and high stability for transactions.  
+Especially in payment-related scenarios, this is an important factor because data consistency must always be ensured.
 
-Zusätzlich bietet PostgreSQL:
+Additionally, PostgreSQL offers:
 
-- starke Constraint-Mechanismen,
-- gute Unterstützung relationaler Daten,
-- hohe Stabilität im Mehrbenutzerbetrieb,
-- sowie sehr gute Dokumentation und Community-Unterstützung.
+- strong constraint mechanisms,
+- excellent support for relational data,
+- high stability in multi-user environments,
+- as well as very good documentation and community support.
 
-Da ein Onlineshop stark relationale Daten verwendet (Benutzer, Produkte, Warenkörbe, Bestellungen, Zahlungen), eignet sich PostgreSQL besonders gut.
+Since an online shop heavily relies on relational data (users, products, shopping carts, orders, payments), PostgreSQL is particularly well suited.
 
 ---
 
 ## MySQL/MariaDB
 
-MySQL/MariaDB ist ebenfalls weit verbreitet und gut dokumentiert.  
-Mit der InnoDB-Engine werden ACID-Transaktionen unterstützt.
+MySQL/MariaDB is also widely used and well documented.  
+With the InnoDB engine, ACID transactions are supported.
 
-Im Vergleich zu PostgreSQL bietet das System jedoch etwas weniger strikte Standardmechanismen und geringere Flexibilität bei komplexeren relationalen Anforderungen.
+Compared to PostgreSQL, however, the system provides slightly less strict default mechanisms and less flexibility for more complex relational requirements.
 
-Für klassische Webanwendungen ist MySQL/MariaDB dennoch eine solide Lösung.
+Nevertheless, MySQL/MariaDB remains a solid solution for traditional web applications.
 
 ---
 
 ## SQLite
 
-SQLite ist sehr einfach einzurichten und benötigt keinen separaten Datenbankserver.
+SQLite is very easy to set up and does not require a separate database server.
 
-Für kleinere Anwendungen oder lokale Entwicklungsumgebungen ist SQLite gut geeignet.  
-Da SQLite dateibasiert arbeitet, bestehen jedoch Einschränkungen bei gleichzeitigem Mehrbenutzerzugriff und Skalierbarkeit.
+It is well suited for smaller applications or local development environments.  
+However, since SQLite is file-based, there are limitations regarding concurrent multi-user access and scalability.
 
-Für einen produktiven Onlineshop mit mehreren parallelen Zugriffen ist SQLite daher nur bedingt geeignet.
+Therefore, SQLite is only conditionally suitable for a production online shop with multiple simultaneous users.
 
 ---
 
 ## MongoDB
 
-MongoDB ist eine dokumentenorientierte NoSQL-Datenbank.
+MongoDB is a document-oriented NoSQL database.
 
-Sie bietet hohe Flexibilität bei unstrukturierten Daten, eignet sich jedoch weniger für stark relationale Datenmodelle mit komplexen Transaktionen.
+It offers high flexibility for unstructured data but is less suitable for highly relational data models with complex transactions.
 
-Da Zahlungs- und Bestellprozesse konsistente relationale Datenstrukturen benötigen, wurde MongoDB als weniger geeignet bewertet.
-
----
-
-# Konsequenzen
-
-## Positiv
-
-- Hohe Transaktionssicherheit für Zahlungsprozesse
-- Sehr gute Konsistenz der Daten
-- Gute Skalierbarkeit
-- Open-Source-Lösung ohne Lizenzkosten
-- Sehr gute Dokumentation und Community-Unterstützung
-- Gute Integration in moderne Webanwendungen
-
-## Negativ / Zu beachten
-
-- Höhere Einarbeitung im Vergleich zu SQLite
-- Einrichtung und Administration etwas komplexer
-- Teammitglieder benötigen Grundkenntnisse in PostgreSQL und relationalem Datenbankdesign
+Since payment and ordering processes require consistent relational data structures, MongoDB was rated as less suitable.
 
 ---
 
-# Entscheidung
+# Consequences
 
-Für das Projekt **AutoTeile26** wird **PostgreSQL** als Datenbanksystem gewählt.
+## Positive
 
-PostgreSQL erfüllt die Anforderungen des Projekts am besten, insbesondere im Bereich:
+- High transaction safety for payment processes
+- Very good data consistency
+- Good scalability
+- Open-source solution without license costs
+- Excellent documentation and community support
+- Good integration into modern web applications
 
-- Transaktionssicherheit,
-- konsistente Zahlungsabwicklung,
-- Mehrbenutzerbetrieb,
-- sowie relationale Datenmodellierung.
+## Negative / Considerations
 
-Da im Projekt Zahlungsprozesse über PayPal verarbeitet werden und Bestellungen zuverlässig gespeichert werden müssen, ist eine stabile ACID-konforme Datenbank notwendig.
+- Higher learning curve compared to SQLite
+- Setup and administration are somewhat more complex
+- Team members require basic knowledge of PostgreSQL and relational database design
 
-PostgreSQL bietet hierfür die beste Gesamtlösung und wird daher als bevorzugte Datenbank vorgeschlagen.
+---
+
+# Decision
+
+For the project **AutoTeile26**, **PostgreSQL** is selected as the database system.
+
+PostgreSQL best fulfills the project requirements, especially regarding:
+
+- transaction safety,
+- consistent payment processing,
+- multi-user operation,
+- and relational data modeling.
+
+Since the project processes payments via PayPal and orders must be stored reliably, a stable ACID-compliant database is required.
+
+PostgreSQL provides the best overall solution and is therefore proposed as the preferred database system.
