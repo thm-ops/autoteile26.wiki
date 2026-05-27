@@ -1,6 +1,7 @@
 # Qualitäts- und Sicherheitsziele
 ## PCI-DSS?
 PCI-DSS umfasst 12 Hauptanforderungen in 6 Kategorien:
+
 **Aufbau und Wartung eines sicheren Netzwerks:**
 • 1. Installation und Wartung von Firewalls zum Schutz der Karteninhaberdaten
 • 2. Keine Verwendung von Herstellerstandards für Passwörter und Sicherheitsparameter
