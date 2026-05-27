@@ -1,9 +1,8 @@
-# Qualitäts- und Sicherheitsziele
-## BaFIn
+# BaFIn
 
-## PCI-DSS
+# PCI-DSS
 
-## PCI-DSS
+# PCI-DSS
 PCI-DSS umfasst 12 Hauptanforderungen in 6 Kategorien:
 
 **Aufbau und Wartung eines sicheren Netzwerks:**
