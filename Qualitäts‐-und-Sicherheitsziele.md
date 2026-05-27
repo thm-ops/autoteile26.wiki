@@ -1,6 +1,9 @@
 # BaFIn
 
 # PSD2
+1. Starke Kundenauthentifizierung: Verbindliche Einführung der Zwei-Faktor-Authentifizierung für den Kontozugriff und elektronische Zahlungen.
+2. Access to Account (XS2A): Verpflichtung der Banken, Schnittstellen (APIs) für Drittanbieter bereitzustellen, damit diese mit Kundenzustimmung auf Kontodaten zugreifen können.
+3. Für Drittanbieter: Registrierung und Lizenzierung bei nationalen Aufsichtsbehörden wie der BaFin.
 
 # PCI-DSS
 PCI-DSS umfasst 12 Hauptanforderungen in 6 Kategorien:
