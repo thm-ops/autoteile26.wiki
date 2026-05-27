@@ -1,6 +1,6 @@
 # BaFIn
 
-# PCI-DSS
+# PSD2
 
 # PCI-DSS
 PCI-DSS umfasst 12 Hauptanforderungen in 6 Kategorien:
