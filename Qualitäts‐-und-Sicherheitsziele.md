@@ -3,8 +3,8 @@
 - Code tut was er tuen soll?
 - Input-Validierung & Error Handling
 - Code verständlichkeit
- -- Sinnvolle Variablen-, Funktionen- und Klassennamen
- -- Ist der Code gut kommentiert (wo nötig) und selbst erklärend?
+ * Sinnvolle Variablen-, Funktionen- und Klassennamen
+ - Ist der Code gut kommentiert (wo nötig) und selbst erklärend?
 - Keine sensiblen Daten (Passwörter, API Keys) im Code
 
 # BaFIn
