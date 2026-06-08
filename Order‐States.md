@@ -6,6 +6,11 @@ Order States describe the different stages an order goes through during its life
 
 The goal of Order States is to make the order process transparent, traceable, and easy to manage.
 
+## Autoteile26 Oder Lifecycle Diagram 
+
+<img width="324" height="1921" alt="OderLifecycle_Autoteile26" src="https://github.com/user-attachments/assets/12dac118-26e0-4dcc-bb99-eea2b69b71cb" />
+
+
 ## Context in Autoteile26
 
 In Autoteile24, Order States represent the complete order fulfillment process, from placing an order to the successful delivery of the purchased car parts.
