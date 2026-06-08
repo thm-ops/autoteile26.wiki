@@ -5,6 +5,7 @@
 Order States describe the different stages an order goes through during its lifecycle in an e-commerce system. Each state represents the current status of an order and defines which actions can be performed next.
 
 The goal of Order States is to make the order process transparent, traceable, and easy to manage.
+
 --- 
 
 ## Context in Autoteile26
