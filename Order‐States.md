@@ -11,3 +11,17 @@ The goal of Order States is to make the order process transparent, traceable, an
 In Autoteile24, Order States represent the complete order fulfillment process, from placing an order to the successful delivery of the purchased car parts.
 
 The states focus on the business and logistics process of the online shop and are independent of specific payment providers such as PayPal.
+
+
+
+
+
+
+
+
+
+
+## Appendix 
+
+A possible future integration with PayPal can be based on the official PayPal Orders API. The API provides a standardized order workflow, including order creation, approval, authorization, capture, and completion. This makes it possible to map Autoteile24 order states to corresponding PayPal payment events while keeping the order management process independent from the payment provider. For implementation details and supported workflows, refer to the official PayPal documentation.
+[[https://developer.paypal.com/api/rest/integration/orders-api/ | PayPal Orders API Integration Guide]]
