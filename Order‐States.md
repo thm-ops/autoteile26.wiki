@@ -45,6 +45,9 @@ A possible future integration with PayPal can be based on the official PayPal Or
 * **`Order Cancelled`**: The order was aborted. This happens either automatically due to a failed payment, or manually by the customer prior to shipping.
 * **`Await Return`**: The customer registered a return in the portal or refused delivery. The system is waiting for the physical arrival of the goods.
 * **`Returned`**: The returned items have arrived at the warehouse, passed quality check, inventory has been released, and the refund has been issued.
+* **`Trigger Refund`**: The payment amount of the selected items will be refunded.
+* **`Release Inventory`**: The selected items will be purchasable again in the web-shop.
+
 
 ---
 
