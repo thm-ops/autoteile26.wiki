@@ -26,7 +26,7 @@ The states focus on the business and logistics process of the online shop and ar
 A possible future integration with PayPal can be based on the official PayPal Orders API. The API provides a standardized order workflow, including order creation, approval, authorization, capture, and completion. This makes it possible to map Autoteile26 order states to corresponding PayPal payment events while keeping the order management process independent from the payment provider. For implementation details and supported workflows, refer to the official PayPal documentation.
 [[ PayPal Orders API Integration Guide | https://developer.paypal.com/api/rest/integration/orders-api/ ]] and [[Get started wit PayPal REST APIs | https://developer.paypal.com/api/rest/ ]] 
 ---
-#New Suggestion of Order States Diagram
+# New Suggestion of Order States Diagram
 
 ## Process overview
 <img width="628" height="769" alt="image" src="https://github.com/user-attachments/assets/cefd32c1-c21c-402b-92bb-13b4a129283f" />
