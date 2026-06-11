@@ -29,7 +29,8 @@ A possible future integration with PayPal can be based on the official PayPal Or
 # New Suggestion of Order States Diagram
 
 ## Process overview
-<img width="628" height="769" alt="image" src="https://github.com/user-attachments/assets/cefd32c1-c21c-402b-92bb-13b4a129283f" />
+<img width="711" height="738" alt="image" src="https://github.com/user-attachments/assets/a32aae36-69c0-46a6-8bcc-538c2da1007c" />
+
 
 ## Definition of orderstates
 ### 1. Core States (Standard Flow)
