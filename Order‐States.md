@@ -4,7 +4,7 @@
 <img width="711" height="738" alt="image" src="https://github.com/user-attachments/assets/a32aae36-69c0-46a6-8bcc-538c2da1007c" />
 
 
-## Definition of orderstates
+## Definition of order states
 ### 1. Core States (Standard Flow)
 * **`Order Placed`**: The order has been submitted by the customer in the webshop. Payment validation will occur in the next step.
 * **`Order Successful`**: The payment has been successfully confirmed. The order is now ready for fulfillment.
