@@ -16,6 +16,4 @@ The User table is the foundation for:
 
 This schema is intentionally kept minimal and should be considered a first version. Future extensions are planned, such as relations to other entities (e.g., orders or carts).
 
-<img width="254" height="338" alt="image" src="https://github.com/user-attachments/assets/802a8200-b09f-4dc4-9a49-06b1f18aceca" />
-
-
+<img width="267" height="338" alt="image" src="https://github.com/user-attachments/assets/1206ad98-e268-47f1-83a4-b32ec5368780" />
