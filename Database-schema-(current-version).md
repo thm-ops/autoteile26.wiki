@@ -16,7 +16,7 @@ The User table is the foundation for:
 
 This schema is intentionally kept minimal and should be considered a first version. Future extensions are planned, such as relations to other entities (e.g., orders or carts).
 
-``
+```
 CREATE TABLE user (
     id UUID PRIMARY KEY DEFAULT gen_random_uuid(),
     email VARCHAR(255) UNIQUE NOT NULL,
@@ -24,7 +24,7 @@ CREATE TABLE user (
     "createdAt" TIMESTAMP NOT NULL DEFAULT NOW(),
     "updatedAt" TIMESTAMP NOT NULL DEFAULT NOW()
 );
-``
+```
 
 # Database Schema for Products
 The Schema is split in 3 Parts:
