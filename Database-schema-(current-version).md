@@ -16,7 +16,13 @@ The User table is the foundation for:
 
 This schema is intentionally kept minimal and should be considered a first version. Future extensions are planned, such as relations to other entities (e.g., orders or carts).
 
-<img width="267" height="338" alt="image" src="https://github.com/user-attachments/assets/1206ad98-e268-47f1-83a4-b32ec5368780" />
+``CREATE TABLE "user" (
+    id UUID PRIMARY KEY DEFAULT gen_random_uuid(),
+    email VARCHAR(255) UNIQUE NOT NULL,
+    password VARCHAR(255) NOT NULL,
+    "createdAt" TIMESTAMP NOT NULL DEFAULT NOW(),
+    "updatedAt" TIMESTAMP NOT NULL DEFAULT NOW()
+);``
 
 # Database Schema for Products
 The Schema is split in 3 Parts:
